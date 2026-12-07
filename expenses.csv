@@ -1,0 +1,21 @@
+Expense_ID,Date,Category,Description,Amount
+E001,2026-11-01,Food,Lunch,180.0
+E002,2026-11-02,Transport,Bus,40.0
+E003,2026-11-03,Shopping,Notebook,120.0
+E004,2026-11-04,Food,Dinner,260.0
+E005,2026-11-05,Utilities,Mobile recharge,299.0
+E006,2026-11-06,food ,Snacks,75.0
+E007,2026-11-07,Transport,Auto,150.0
+E008,2026-11-08,,Medicine,210.0
+E009,2026-11-09,Education,Notebook,95.0
+E010,2026-11-10,Food,Groceries,
+E011,2026-11-11,Shopping,Clothes,850.0
+E012,2026-11-12,Utilities,Electricity,620.0
+E013,2026-11-13,Transport,Train,180.0
+E014,2026-11-14,Food,Tea,25.0
+E015,2026-11-15,Education,Course material,450.0
+E016,,Shopping,Water bottle,160.0
+E017,2026-11-17,Food,Breakfast,0.0
+E018,2026-11-18,Food,Refund/invalid entry,-50.0
+E019,not-a-date,Transport,Taxi,220.0
+E020,2026-11-02,Transport,Bus,40.0

@@ -1,0 +1,34 @@
+TESTING EVIDENCE
+================
+
+Command: python -m unittest -v
+
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+test_boundary_invalid_date_is_removed (test_expense_analysis.ExpenseCleaningTests.test_boundary_invalid_date_is_removed) ... /mnt/data/expense_data_cleaning_project/expense_analysis.py:36: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  df["Date"] = pd.to_datetime(df["Date"], errors="coerce")
+ok
+test_boundary_zero_is_kept_negative_is_removed (test_expense_analysis.ExpenseCleaningTests.test_boundary_zero_is_kept_negative_is_removed) ... ok
+test_missing_category_and_amount_imputation (test_expense_analysis.ExpenseCleaningTests.test_missing_category_and_amount_imputation) ... ok
+test_normal_cleaning_and_duplicate_removal (test_expense_analysis.ExpenseCleaningTests.test_normal_cleaning_and_duplicate_removal) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.036s
+
+OK
+
+BOUNDARY CASES COVERED
+- Duplicate transaction: duplicate row is removed.
+- Missing category: replaced with 'Uncategorized'.
+- Missing amount: replaced using median of valid non-negative amounts.
+- Zero amount: retained as valid.
+- Negative amount: removed as invalid.
+- Invalid/missing date: removed.
